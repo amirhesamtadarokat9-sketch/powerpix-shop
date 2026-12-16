@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POWERPIX SHOP | فروشگاه گیمینگ</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#14223a;--blue:#36a8ff;--cyan:#69e0ff;--text:#eef6ff;--muted:#9db0c9;--line:#223550}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#153d68 0,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:5;background:#080d18df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1px;font-size:21px;direction:ltr}.brand span{color:var(--cyan)}.links{display:flex;gap:25px;color:var(--muted);font-size:14px}.actions{display:flex;gap:10px;align-items:center}
+button{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:11px 15px;border-radius:12px;font:inherit;cursor:pointer}button:hover{border-color:var(--blue)}.primary{background:linear-gradient(110deg,#1688ef,#35c7e9);color:#06111e;border:0;font-weight:800}
+.hero{padding:76px 0 58px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--cyan);background:#10263d;border:1px solid #21486a;padding:8px 13px;border-radius:99px;font-size:12px}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.15;margin:20px 0 15px;direction:ltr;text-align:right}.hero h1 span{color:var(--cyan);text-shadow:0 0 30px #36a8ff55}.hero p{color:var(--muted);line-height:2;max-width:560px}.hero-buttons{display:flex;gap:12px;margin-top:25px;flex-wrap:wrap}.hero-art{min-height:300px;border:1px solid #24517a;border-radius:28px;background:linear-gradient(145deg,#173b61,#0d1728 65%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 20px 70px #0008}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #5ccfff33;border-radius:50%;width:310px;height:310px}.hero-art:after{width:220px;height:220px}.cube{font-size:100px;filter:drop-shadow(0 0 25px #38baff99);z-index:1}.art-label{position:absolute;bottom:22px;letter-spacing:4px;color:#b9eaff;font-weight:900;direction:ltr}
+section{padding:35px 0 55px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section-head h2{margin:0;font-size:27px}.section-head p{margin:7px 0 0;color:var(--muted);font-size:13px}.filters{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:20px}.filter.active{background:#123d61;border-color:var(--blue);color:var(--cyan)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.product{background:linear-gradient(160deg,#14243a,#0d1626);border:1px solid var(--line);border-radius:19px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-4px);border-color:#347eb5}.product-art{height:155px;display:grid;place-items:center;font-size:54px;background:radial-gradient(circle at 50% 30%,#24547c,#101c30 70%)}.product-body{padding:17px}.tag{font-size:11px;color:var(--cyan);background:#12304a;padding:6px 9px;border-radius:30px}.product h3{margin:14px 0 8px;font-size:17px}.desc{color:var(--muted);font-size:12px;line-height:1.8;min-height:42px}.price-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:17px}.price{font-weight:900;color:#8ee7ff}.small{font-size:11px;color:var(--muted)}
+.notice{border:1px solid #66502b;background:#2b2416;color:#f5d99c;padding:15px 17px;border-radius:14px;font-size:12px;line-height:1.9;margin-top:22px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.cart-panel{position:fixed;inset:0;background:#0009;z-index:10;display:none;justify-content:flex-start}.cart-panel.open{display:flex}.cart{width:min(410px,92vw);height:100%;background:#0d1728;padding:22px;box-shadow:0 0 50px #0008;overflow:auto}.cart-head{display:flex;justify-content:space-between;align-items:center}.cart-item{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.cart-total{display:flex;justify-content:space-between;margin:22px 0;font-weight:900}.empty{color:var(--muted);padding:30px 0;text-align:center}
+body.en{direction:ltr}body.en .hero h1{text-align:left}body.en .hero p{text-align:left}body.en .cart-panel{justify-content:flex-end}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:230px}.grid{grid-template-columns:repeat(2,1fr)}.links{display:none}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.nav{height:66px}.brand{font-size:17px}.hero{gap:25px}.hero h1{font-size:42px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="brand" href="#">POWERPIX <span>SHOP</span></a>
+ <nav class="links"><a href="#home" data-fa="خانه" data-en="Home">خانه</a><a href="#products" data-fa="محصولات" data-en="Products">محصولات</a><a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a></nav>
+ <div class="actions"><button id="langBtn" aria-label="Change language">EN</button><button onclick="openCart()">🛒 <span data-fa="سبد" data-en="Cart">سبد</span> (<b id="cartCount">0</b>)</button></div>
+</div></header>
+<main>
+<div class="wrap" id="home"><div class="hero">
+ <div><span class="eyebrow" data-fa="⚡ فروشگاه دیجیتال گیمینگ" data-en="⚡ DIGITAL GAMING STORE">⚡ فروشگاه دیجیتال گیمینگ</span>
+ <h1>POWERPIX <span>SHOP</span></h1>
+ <p data-fa="دنیای محصولات گیمینگ در یک‌جا. محصولات دیجیتال و آیتم‌های بازی را در یک محیط ساده و جذاب ببین." data-en="Your gaming digital marketplace. Explore gaming products and digital items in one clean, modern place.">دنیای محصولات گیمینگ در یک‌جا. محصولات دیجیتال و آیتم‌های بازی را در یک محیط ساده و جذاب ببین.</p>
+ <div class="hero-buttons"><a class="primary" style="padding:13px 19px;border-radius:12px" href="#products" data-fa="دیدن محصولات" data-en="Explore products">دیدن محصولات</a><a href="#about"><button data-fa="درباره فروشگاه" data-en="About the shop">درباره فروشگاه</button></a></div>
+ </div>
+ <div class="hero-art"><div class="cube">🎮</div><div class="art-label">LEVEL UP YOUR GAME</div></div>
+</div></div>
+<section id="products"><div class="wrap">
+ <div class="section-head"><div><h2 data-fa="محصولات فروشگاه" data-en="Store products">محصولات فروشگاه</h2><p data-fa="دو محصول ثبت شده‌اند؛ قیمت‌ها و موجودی باید توسط فروشنده تأیید شوند." data-en="Two listings added; prices and availability must be confirmed by the seller.">دو محصول ثبت شده‌اند؛ قیمت‌ها و موجودی باید توسط فروشنده تأیید شوند.</p></div></div>
+ <div class="filters"><button class="filter active" data-cat="all" data-fa="همه" data-en="All">همه</button><button class="filter" data-cat="minecraft">Minecraft</button><button class="filter" data-cat="cs2">CS2</button><button class="filter" data-cat="items" data-fa="آیتم‌ها" data-en="Items">آیتم‌ها</button></div>
+ <div class="grid" id="productGrid"></div>
+ <div class="notice" data-fa="توجه: این نسخه فقط پیش‌نمایش فروشگاه است؛ پرداخت، ثبت سفارش و تحویل خودکار فعال نیست. پیش از فروش هر نوع اکانت یا آیتم، قوانین رسمی بازی و پلتفرم مربوط را بررسی کن. اطلاعات ورود، رمز عبور یا کد تأیید را در این سایت جمع‌آوری نکن." data-en="Note: This is a storefront demo only. Checkout, order processing and automated delivery are not enabled. Check each game's and platform's official rules before offering accounts or items. Never collect passwords or verification codes here.">توجه: این نسخه فقط پیش‌نمایش فروشگاه است؛ پرداخت، ثبت سفارش و تحویل خودکار فعال نیست. پیش از فروش هر نوع اکانت یا آیتم، قوانین رسمی بازی و پلتفرم مربوط را بررسی کن. اطلاعات ورود، رمز عبور یا کد تأیید را در این سایت جمع‌آوری نکن.</div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div><h2 data-fa="درباره POWERPIX SHOP" data-en="About POWERPIX SHOP">درباره POWERPIX SHOP</h2><p data-fa="یک فروشگاه گیمینگ با طراحی مدرن و دو زبانه." data-en="A modern bilingual gaming storefront.">یک فروشگاه گیمینگ با طراحی مدرن و دو زبانه.</p></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><b class="brand">POWERPIX <span>SHOP</span></b><span data-fa="© ۲۰۲۶ POWERPIX SHOP — نسخه نمایشی" data-en="© 2026 POWERPIX SHOP — Demo version">© ۲۰۲۶ POWERPIX SHOP — نسخه نمایشی</span></div></footer>
+<div class="cart-panel" id="cartPanel" onclick="if(event.target===this)closeCart()"><div class="cart"><div class="cart-head"><h2 data-fa="سبد خرید" data-en="Shopping cart">سبد خرید</h2><button onclick="closeCart()">✕</button></div><div id="cartItems"></div><div class="cart-total"><span data-fa="جمع کل" data-en="Total">جمع کل</span><span id="cartTotal">۰ تومان</span></div><button class="primary" style="width:100%" onclick="alert(isEnglish?'Checkout is disabled in this demo.':'پرداخت در این نسخه نمایشی فعال نیست.') " data-fa="ادامه (غیرفعال)" data-en="Continue (disabled)">ادامه (غیرفعال)</button></div></div>
+<script>
+const products=[
+ {id:1,cat:'minecraft',icon:'⛏️',nameFa:'اکانت Minecraft Premium — Full Access',nameEn:'Minecraft Premium Account — Full Access',descFa:'اکانت پریمیوم ماینکرفت؛ توضیحات و شرایط تحویل را پیش از سفارش بررسی کنید.',descEn:'Minecraft Premium account. Review the listing details and delivery terms before ordering.',price:2400000},
+ {id:2,cat:'cs2',icon:'🎯',nameFa:'اکانت CS2 Prime',nameEn:'CS2 Prime Account',descFa:'اکانت پرایم کانتر استرایک ۲؛ شرایط انتقال و قوانین رسمی استیم را پیش از خرید بررسی کنید.',descEn:'Counter-Strike 2 Prime account. Check Steam rules and account-transfer restrictions before purchase.',price:4000000}
+];
+let cart=[],activeCat='all',isEnglish=false;
+const fmt=n=>n.toLocaleString('fa-IR')+' تومان';
+function renderProducts(){const grid=document.getElementById('productGrid');grid.innerHTML='';products.filter(p=>activeCat==='all'||p.cat===activeCat).forEach(p=>{const el=document.createElement('article');el.className='product';el.innerHTML=`<div class="product-art">${p.icon}</div><div class="product-body"><span class="tag">${p.cat.toUpperCase()}</span><h3>${isEnglish?p.nameEn:p.nameFa}</h3><div class="desc">${isEnglish?p.descEn:p.descFa}</div><div class="price-row"><span class="price">${fmt(p.price)}</span><button class="primary" onclick="addToCart(${p.id})">${isEnglish?'Add to cart':'افزودن به سبد'}</button></div></div>`;grid.appendChild(el)})}
+function addToCart(id){cart.push(id);document.getElementById('cartCount').textContent=cart.length}
+function openCart(){document.getElementById('cartPanel').classList.add('open');renderCart()}
+function closeCart(){document.getElementById('cartPanel').classList.remove('open')}
+function renderCart(){const box=document.getElementById('cartItems');if(!cart.length){box.innerHTML=`<div class="empty">${isEnglish?'Your cart is empty.':'سبد خرید خالی است.'}</div>`}else{box.innerHTML=cart.map((id,i)=>{const p=products.find(x=>x.id===id);return `<div class="cart-item"><span>${isEnglish?p.nameEn:p.nameFa}</span><span>${fmt(p.price)} <button onclick="removeItem(${i})">×</button></span></div>`}).join('')}document.getElementById('cartTotal').textContent=fmt(cart.reduce((s,id)=>s+products.find(p=>p.id===id).price,0))}
+function removeItem(i){cart.splice(i,1);document.getElementById('cartCount').textContent=cart.length;renderCart()}
+function setLanguage(en){isEnglish=en;document.body.classList.toggle('en',en);document.documentElement.lang=en?'en':'fa';document.documentElement.dir=en?'ltr':'rtl';document.getElementById('langBtn').textContent=en?'فا':'EN';document.querySelectorAll('[data-fa]').forEach(el=>el.textContent=en?el.dataset.en:el.dataset.fa);renderProducts();if(document.getElementById('cartPanel').classList.contains('open'))renderCart()}
+document.getElementById('langBtn').addEventListener('click',()=>setLanguage(!isEnglish));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');activeCat=btn.dataset.cat;renderProducts()}));
+renderProducts();
+</script>
+</body></html>
